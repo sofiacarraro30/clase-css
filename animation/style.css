@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: black;
+}
+
+.loader {
+    width: 100px;
+    height: 100px;
+    background: conic-gradient(from 0deg,
+          #00f0ff,
+          #ff00f7,
+          #00ff88,
+          #00f0ff);
+    border-radius: 50%;    
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    animation: girar 2s infinite linear;
+
+          
+
+}
+
+.center-loader {
+    background-color: rgb(0, 0, 0);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+@keyframes girar {
+
+0% {
+    transform: rotateY(0deg) rotateZ(0deg);
+}
+
+50% {}
+
+100% {
+    transform: rotateY(360deg) rotateZ(360deg);
+}
+
+}

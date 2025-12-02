@@ -8,8 +8,9 @@
 
 body {
     display: flex;
-    
+    align-items: center;
     justify-content: center;
+    min-height: 100vh;
 }
 
 
@@ -18,4 +19,35 @@ body {
     height: 200px;
     width: 200px;
     margin: 10px;
+    transition: all 2s ease-in-out;
+    
+}
+
+.box:hover {
+    background-color: crimson;
+    transform: scale(2) rotate(40deg)
+     
+    
+    
+}
+
+.ball {
+    height: 200px;
+    width: 200px;
+    background-color: violet;
+    border-radius: 50%;
+    animation: rebotar 2s infinite alternate linear;
+}
+
+@keyframes rebotar {
+    0% {
+        transform: scale(1);
+        background-color: rgb(6, 125, 0);
+        
+    }
+
+    100% {
+        transform: scale(10);
+        background-color: aqua;
+    }
 }

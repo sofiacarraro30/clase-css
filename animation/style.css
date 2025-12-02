@@ -24,7 +24,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;  
-    animation: girar 2s infinite linear;
+    animation: girar 2s infinite linear, brillar 2s;
 
           
 
@@ -40,13 +40,14 @@ body {
 @keyframes girar {
 
 0% {
-    transform: rotateZ(0deg);
+    transform: rotateY(0deg) rotateZ(0deg);
 }
 
 50% {}
 
 100% {
-    transform: rotateZ(360deg);
+    transform: rotateY(360deg) rotateZ(360deg);
+}
 }
 
-}
+

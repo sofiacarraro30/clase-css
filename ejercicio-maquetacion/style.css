@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Overpass", sans-serif;
+
+}
+
+body {
+    background-color: hsl(216, 12%, 8%);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container-card {
+    background-color: hsl(213, 19%, 18%);
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+
+img {
+    background-color: hsl(214, 13%, 24%);
+    padding: 10px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-weight: 800;
+}
+
+p{
+    font-size: 13px;
+    color: grey;
+    margin: 10px 0;
+}
+
+form ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+
+}
+
+form ul li input {
+     background-color: hsl(214, 13%, 24%);
+     width: 40px;
+     height: 40px;
+     border-radius: 50%;
+     border: none;
+     color: gray;
+     cursor: pointer;
+     transition: background-color 0.3s;
+
+}
+
+#form-feedback input:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: white;
+}
+
+button[type="submit"] {
+    background-color:  hsl(25, 97%, 53%);
+    width: 100%;
+    margin-top: 20px;
+    padding: 8px 0;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s
+}
+
+button:hover{
+    background-color: white;
+}
+
